@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 99%;
+    --foreground: 30 4% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 30 4% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 4% 16%;
+    --primary: 25 82% 52%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 357 59% 50%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 244 27% 91%;
+    --muted-foreground: 35 5% 45%;
+    --accent: 244 27% 91%;
+    --accent-foreground: 30 4% 16%;
+    --destructive: 10 100% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 244 27% 91%;
+    --input: 244 27% 91%;
+    --ring: 25 82% 52%;
+    --radius: 0.85rem;
+    --sidebar-background: 240 10% 98%;
+    --sidebar-foreground: 240 5% 45%;
+    --sidebar-primary: 25 82% 52%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 25 90% 95%;
+    --sidebar-accent-foreground: 25 82% 52%;
+    --sidebar-border: 240 5% 90%;
+    --sidebar-ring: 25 82% 52%;
+  }
+  .dark {
+    /* Premium Coffee Espresso Palette */
+    --background: 30 15% 8%;
+    --foreground: 40 20% 96%;
+    --card: 30 12% 12%;
+    --card-foreground: 40 20% 96%;
+    --popover: 30 15% 8%;
+    --popover-foreground: 40 20% 96%;
+    --primary: 25 85% 65%;
+    --primary-foreground: 30 15% 10%;
+    --secondary: 30 10% 18%;
+    --secondary-foreground: 40 20% 96%;
+    --muted: 30 12% 15%;
+    --muted-foreground: 30 10% 60%;
+    --accent: 30 12% 18%;
+    --accent-foreground: 40 20% 99%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 30 12% 18%;
+    --input: 30 12% 18%;
+    --ring: 25 85% 65%;
+    --sidebar-background: 30 15% 9%;
+    --sidebar-foreground: 30 10% 65%;
+    --sidebar-primary: 25 85% 65%;
+    --sidebar-primary-foreground: 30 15% 10%;
+    --sidebar-accent: 25 82% 15%;
+    --sidebar-accent-foreground: 25 85% 65%;
+    --sidebar-border: 30 12% 15%;
+    --sidebar-ring: 25 85% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-none transition-colors duration-200;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary;
+  }
+  
+  /* Reduced Motion */
+  .reduced-motion * {
+    @apply transition-none animate-none !important;
+  }
+
+  /* Compact Mode */
+  .compact-mode table td, .compact-mode table th {
+    @apply py-2 px-4 !important;
+  }
+  .compact-mode .card-premium {
+    @apply p-2 !important;
+  }
+  .compact-mode .card-header {
+    @apply p-3 !important;
+  }
+  .compact-mode .card-content {
+    @apply p-3 pt-0 !important;
+  }
+
+  /* Scrollbar Customization for Coffee UI */
+  ::-webkit-scrollbar {
+    @apply w-1.5 h-1.5;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full hover:bg-muted-foreground/40;
+  }
+
+  /* Typography Refinements */
+  h1, h2, h3, h4 {
+    @apply tracking-tight font-bold;
+  }
+
+  .reading-mode {
+    --radius: 1rem;
+  }
+  
+  body.reading-mode {
+    @apply text-lg leading-relaxed;
+  }
+  
+  .reading-mode main {
+    @apply max-w-5xl mx-auto px-6 lg:px-16;
+  }
+  
+  .reading-mode .card {
+    @apply shadow-xl border-2 border-primary/5;
+  }
+}
+
+@layer components {
+  .btn-hover-effect {
+    @apply active:scale-95 transition-transform;
+  }
+  
+  .card-premium {
+    @apply shadow-sm hover:shadow-md border-primary/5 transition-all duration-300;
+  }
+}

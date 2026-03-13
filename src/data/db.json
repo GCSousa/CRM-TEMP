@@ -1,0 +1,510 @@
+{
+  "clients": [
+    {
+      "id": "c-1",
+      "razaoSocial": "Indústria Metalúrgica Gaucha S.A.",
+      "nomeFantasia": "METALÚRGICA GAUCHA",
+      "cpfCnpj": "12.345.678/0001-90",
+      "endereco": "Rua da Automação, 500, Curitiba - PR",
+      "telefone": "(41) 3344-5566",
+      "email": "compras@metalgaucha.com.br",
+      "responsaveis": [
+        {
+          "nome": "Ricardo Menezes",
+          "cargo": "Gerente de Manutenção",
+          "email": "ricardo@metalgaucha.com.br",
+          "telefone": "(41) 99887-7665"
+        }
+      ],
+      "areaAtuacao": "Metalúrgica",
+      "vendedorResponsavelId": "user-4",
+      "tags": [
+        "VIP CODA",
+        "Estratégico"
+      ],
+      "createdAt": "2024-01-10T10:00:00Z"
+    },
+    {
+      "id": "c-2",
+      "razaoSocial": "Alimentos Aurora do Sul S.A.",
+      "nomeFantasia": "AURORA ALIMENTOS",
+      "cpfCnpj": "98.765.432/0001-11",
+      "endereco": "Av. Industrial, 1200, Bento Gonçalves - RS",
+      "telefone": "(54) 3221-1100",
+      "email": "suprimentos@aurora.ind.br",
+      "responsaveis": [
+        {
+          "nome": "Cláudia Santos",
+          "cargo": "Diretora de Compras",
+          "email": "claudia@aurora.ind.br"
+        }
+      ],
+      "areaAtuacao": "Alimentícia",
+      "vendedorResponsavelId": "user-5",
+      "tags": [
+        "Potencial"
+      ],
+      "createdAt": "2024-02-15T14:30:00Z"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "supp-1",
+      "razaoSocial": "Distribuidora de Componentes RS Ltda.",
+      "nomeFantasia": "DISTRIBUIDORA RS",
+      "cpfCnpj": "00.111.222/0001-33",
+      "email": "vendas@distribuidora.com.br",
+      "telefone": "(11) 5566-7788",
+      "endereco": "Rua da Inovação, 10, São Paulo - SP",
+      "categoria": "Eletrônicos",
+      "createdAt": "2024-01-01T08:00:00Z"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "2024-MG-001",
+      "os": "OS-2024-MG-001",
+      "clientId": "c-1",
+      "title": "Retrofit Linha 03 - Upgrade CLP",
+      "status": "Fechado",
+      "value": 45800,
+      "cost": 28000,
+      "items": [
+        {
+          "id": "i-1",
+          "type": "Produto",
+          "description": "CLP Industrial High Performance",
+          "quantity": 2,
+          "unitPrice": 15000,
+          "unitCost": 9000
+        },
+        {
+          "id": "i-2",
+          "type": "Serviço",
+          "description": "Engenharia de Software e Lógica",
+          "quantity": 40,
+          "unitPrice": 395,
+          "unitCost": 250
+        }
+      ],
+      "taxes": [],
+      "commissions": [],
+      "discount": 0,
+      "margin": 15,
+      "probability": 100,
+      "salespersonId": "user-4",
+      "estimatorId": "user-2",
+      "createdAt": "2024-04-05T10:00:00Z",
+      "closedDate": "2024-04-12T15:00:00Z",
+      "billingStatus": "Faturado",
+      "projectStatus": "Concluído",
+      "tags": [
+        "Urgente",
+        "Retrofit"
+      ]
+    },
+    {
+      "id": "2026-2-001",
+      "os": "OS-2026-2-001",
+      "status": "Pendente",
+      "createdAt": "2026-01-30T19:54:12.353Z",
+      "updatedAt": "2026-01-30T19:54:12.353Z",
+      "value": 0,
+      "cost": 0,
+      "title": "teste",
+      "description": "",
+      "internalNotes": "",
+      "clientId": "c-2",
+      "items": [],
+      "taxes": [],
+      "commissions": [],
+      "salespersonId": "user-1",
+      "estimatorId": "user-1",
+      "discount": 0,
+      "margin": 15,
+      "probability": 100,
+      "tags": []
+    },
+    {
+      "id": "2026-1-002",
+      "os": "OS-2026-1-002",
+      "status": "Pendente",
+      "createdAt": "2026-03-13T00:27:43.167Z",
+      "updatedAt": "2026-03-13T00:27:43.167Z",
+      "value": 19437.272399999998,
+      "cost": 10864,
+      "title": "teste",
+      "description": "teste",
+      "internalNotes": "",
+      "clientId": "c-1",
+      "items": [
+        {
+          "id": "item-1773361522686-39wssr7",
+          "type": "Produto",
+          "description": "CLP Industrial CODA v3 Platinum",
+          "quantity": 1,
+          "unitPrice": 12500,
+          "unitCost": 7800,
+          "ncm": "8537.10.20",
+          "cfop": "5101",
+          "serviceCode": ""
+        },
+        {
+          "id": "item-1773361522686-s78f9yo",
+          "type": "Serviço",
+          "description": "Levantamento de campo",
+          "quantity": 8,
+          "unitPrice": 83,
+          "unitCost": 83,
+          "ncm": "",
+          "cfop": "",
+          "serviceCode": "01.01"
+        },
+        {
+          "id": "item-1773361522686-c0u7h77",
+          "type": "Serviço",
+          "description": "Desenvolvimento de Software CLP",
+          "quantity": 16,
+          "unitPrice": 150,
+          "unitCost": 150,
+          "ncm": "",
+          "cfop": "",
+          "serviceCode": "01.01"
+        },
+        {
+          "id": "item-1773361522686-mcz8j0o",
+          "type": "Serviço",
+          "description": "Taxa de Gestão de Projeto",
+          "quantity": 1,
+          "unitPrice": 306.4,
+          "unitCost": 0,
+          "ncm": "",
+          "cfop": "",
+          "serviceCode": "01.01"
+        }
+      ],
+      "taxes": [
+        {
+          "id": "tax-1",
+          "name": "ISS",
+          "percentage": 5
+        }
+      ],
+      "commissions": [
+        {
+          "id": "com-1",
+          "name": "Vendas Internas",
+          "percentage": 2.5,
+          "fixedCost": 0,
+          "type": "externo"
+        }
+      ],
+      "paymentTermId": "pt-1",
+      "salespersonId": "user-1",
+      "estimatorId": "user-1",
+      "discount": 0,
+      "margin": 15,
+      "probability": 100,
+      "tags": []
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "CLP Industrial CODA v3 Platinum",
+      "description": "Controlador Lógico Programável de alta densidade.",
+      "price": 12500,
+      "cost": 7800,
+      "unit": "un",
+      "ncm": "8537.10.20",
+      "cfop": "5101",
+      "createdAt": "2024-01-01T08:00:00Z"
+    },
+    {
+      "id": "prod-2",
+      "name": "IHM Touchscreen 10 polegadas",
+      "description": "Interface Homem Máquina industrial.",
+      "price": 4200,
+      "cost": 2900,
+      "unit": "un",
+      "ncm": "8537.10.19",
+      "cfop": "5101",
+      "createdAt": "2024-01-01T08:00:00Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "serv-1",
+      "name": "Levantamento de campo",
+      "description": "Análise técnica no local da instalação.",
+      "cost": 83,
+      "unit": "horas",
+      "serviceType": "padrão",
+      "serviceCode": "01.01",
+      "createdAt": "2024-01-01T08:00:00Z"
+    },
+    {
+      "id": "serv-2",
+      "name": "Desenvolvimento de Software CLP",
+      "description": "Codificação e lógica de automação.",
+      "cost": 150,
+      "unit": "horas",
+      "serviceType": "padrão",
+      "serviceCode": "01.01",
+      "createdAt": "2024-01-01T08:00:00Z"
+    },
+    {
+      "id": "serv-3",
+      "name": "Taxa de Gestão de Projeto",
+      "description": "Gestão e coordenação técnica.",
+      "cost": 0,
+      "unit": "%",
+      "serviceType": "derivado",
+      "percentage": 10,
+      "serviceCode": "01.01",
+      "createdAt": "2024-01-01T08:00:00Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "name": "Hospedagem Técnica",
+      "cost": 250,
+      "unit": "diária",
+      "createdAt": "2024-01-01T08:00:00Z"
+    },
+    {
+      "id": "exp-2",
+      "name": "Deslocamento (Km)",
+      "cost": 1.8,
+      "unit": "km",
+      "createdAt": "2024-01-01T08:00:00Z"
+    }
+  ],
+  "taxes": [
+    {
+      "id": "tax-1",
+      "name": "ISS",
+      "percentage": 5
+    },
+    {
+      "id": "tax-2",
+      "name": "ICMS",
+      "percentage": 18
+    }
+  ],
+  "taxGroups": [
+    {
+      "id": "tg-1",
+      "name": "Simples Nacional - Serviços",
+      "taxIds": [
+        "tax-1"
+      ]
+    }
+  ],
+  "commissionables": [
+    {
+      "id": "com-1",
+      "name": "Vendas Internas",
+      "type": "interno",
+      "userId": "user-4",
+      "percentage": 2.5,
+      "fixedCost": 0
+    }
+  ],
+  "commissionGroups": [
+    {
+      "id": "cg-1",
+      "name": "Comissão Padrão",
+      "commissionableIds": [
+        "com-1"
+      ]
+    }
+  ],
+  "paymentTerms": [
+    {
+      "id": "pt-1",
+      "name": "30/60/90 dias",
+      "installments": [
+        {
+          "days": 30,
+          "percentage": 0.5
+        },
+        {
+          "days": 60,
+          "percentage": 0.5
+        },
+        {
+          "days": 90,
+          "percentage": 0.5
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Administrador",
+      "email": "admin@coda.com.br",
+      "password": "coda123",
+      "role": "administrador"
+    },
+    {
+      "id": "user-2",
+      "name": "Orçamentista",
+      "email": "orcamento@coda.com.br",
+      "password": "coda123",
+      "role": "orcamentista"
+    },
+    {
+      "id": "user-3",
+      "name": "Desenvolvedor",
+      "email": "dev@coda.com.br",
+      "password": "coda123",
+      "role": "desenvolvedor"
+    },
+    {
+      "id": "user-4",
+      "name": "Vendedor Senior",
+      "email": "vendas@coda.com.br",
+      "password": "coda123",
+      "role": "vendedor"
+    },
+    {
+      "id": "user-5",
+      "name": "Representante Externo",
+      "email": "externo@coda.com.br",
+      "password": "coda123",
+      "role": "representante"
+    }
+  ],
+  "contactHistory": [
+    {
+      "id": "hist-1773320382757",
+      "clientId": "c-1",
+      "contactedPerson": "teste",
+      "type": "WhatsApp",
+      "subject": "teste",
+      "contactDate": "2026-03-12T12:57:43.788Z",
+      "isResolved": false,
+      "createdAt": "2026-03-12T12:59:42.756Z",
+      "updatedAt": "2026-03-12T13:02:54.584Z"
+    },
+    {
+      "id": "hist-1773325919986",
+      "clientId": "c-1",
+      "contactedPerson": "adm",
+      "type": "E-mail",
+      "subject": "teste",
+      "contactDate": "2026-03-10T00:00:00.000Z",
+      "followUpDate": "2026-03-11T00:00:00.000Z",
+      "isResolved": false,
+      "createdAt": "2026-03-12T14:31:59.986Z",
+      "updatedAt": "2026-03-12T15:13:51.991Z"
+    }
+  ],
+  "notifications": [],
+  "recipes": [
+    {
+      "id": "recipe-1",
+      "name": "Kit Automação Standard",
+      "description": "Configuração básica para células de produção.",
+      "items": [
+        {
+          "id": "ri-1",
+          "itemId": "prod-1",
+          "itemType": "Produto",
+          "quantity": 1
+        },
+        {
+          "id": "ri-2",
+          "itemId": "serv-1",
+          "itemType": "Serviço",
+          "quantity": 8
+        },
+        {
+          "id": "ri-3",
+          "itemId": "serv-2",
+          "itemType": "Serviço",
+          "quantity": 16
+        },
+        {
+          "id": "ri-4",
+          "itemId": "serv-3",
+          "itemType": "Serviço",
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2024-01-01T08:00:00Z"
+    }
+  ],
+  "settings": {
+    "manHourCost": 83,
+    "productiveMen": 10,
+    "monthlyFixedCost": 150000,
+    "defaultDiscount": 0,
+    "defaultMargin": 15,
+    "appearance": {
+      "companyName": "CODA AUTOMAÇÃO",
+      "logoUrl": "",
+      "primaryColor": "142 76% 36%",
+      "borderRadius": "0.85rem",
+      "sidebarBranding": "both",
+      "fontFamily": "sans"
+    },
+    "developer": {
+      "version": "v1.5.0",
+      "notes": "- Stepper simplificado (apenas valor unitário).\n- Cockpit financeiro em tempo real com rateio.\n- Correção de importação de serviços.",
+      "updatedAt": "2024-05-23T10:00:00Z"
+    }
+  },
+  "logs": [
+    {
+      "id": "log-1769802725529-nb0wioi",
+      "createdAt": "2026-01-30T19:52:05.529Z",
+      "userId": "user-3",
+      "userName": "Desenvolvedor",
+      "action": "Assumir Papel",
+      "entityType": "auth",
+      "details": "O usuário Desenvolvedor (desenvolvedor) assumiu a visão de: administrador (Administrador)"
+    },
+    {
+      "id": "log-1769802852355-4084n65",
+      "createdAt": "2026-01-30T19:54:12.355Z",
+      "userId": "user-1",
+      "userName": "Sistema",
+      "action": "Criação de Orçamento",
+      "entityType": "budget",
+      "entityId": "2026-2-001",
+      "details": "Orçamento 2026-2-001 criado para o cliente c-2. Valor: R$ 0.00"
+    },
+    {
+      "id": "log-1772729590537-tq6wteu",
+      "createdAt": "2026-03-05T16:53:10.537Z",
+      "userId": "user-system",
+      "userName": "Administrador",
+      "action": "Alteração de Marca",
+      "entityType": "appearance",
+      "details": "Personalização do sistema atualizada (Cores/Logo/Nome/Radius)"
+    },
+    {
+      "id": "log-1773361663184-p0b8juz",
+      "createdAt": "2026-03-13T00:27:43.184Z",
+      "userId": "user-1",
+      "userName": "Sistema",
+      "action": "Criação de Orçamento",
+      "entityType": "budget",
+      "entityId": "2026-1-002",
+      "details": "Orçamento 2026-1-002 criado para o cliente c-1. Valor: R$ 19437.27"
+    },
+    {
+      "id": "log-1773361987155-9btjsdv",
+      "createdAt": "2026-03-13T00:33:07.155Z",
+      "userId": "user-system",
+      "userName": "Administrador",
+      "action": "Alteração de Marca",
+      "entityType": "appearance",
+      "details": "Personalização do sistema atualizada (Cores/Logo/Nome/Radius)"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+src/app/actions/budgetActions.ts(48,5): error TS2322: Type '({ client: Client; salesperson: User | undefined; estimator: User | undefined; paymentTerm: PaymentTerm | undefined; os: string; title: string; ... 26 more ...; updatedAt?: string | undefined; } | null)[]' is not assignable to type 'BudgetWithDetails[]'.
+  Type '{ client: Client; salesperson: User | undefined; estimator: User | undefined; paymentTerm: PaymentTerm | undefined; os: string; title: string; ... 26 more ...; updatedAt?: string | undefined; } | null' is not assignable to type 'BudgetWithDetails'.
+    Type 'null' is not assignable to type 'BudgetWithDetails'.
+src/app/actions/budgetActions.ts(49,25): error TS2677: A type predicate's type must be assignable to its parameter's type.
+  Type 'BudgetWithDetails' is not assignable to type '{ client: Client; salesperson: User | undefined; estimator: User | undefined; paymentTerm: PaymentTerm | undefined; os: string; title: string; ... 26 more ...; updatedAt?: string; }'.
+    Property 'salesperson' is optional in type 'BudgetWithDetails' but required in type '{ client: Client; salesperson: User | undefined; estimator: User | undefined; paymentTerm: PaymentTerm | undefined; os: string; title: string; description?: string | undefined; ... 25 more ...; updatedAt?: string | undefined; }'.
+src/app/actions/budgetActions.ts(50,32): error TS18047: 'b' is possibly 'null'.
+src/app/actions/budgetActions.ts(50,66): error TS18047: 'a' is possibly 'null'.
+src/app/actions/contactHistoryActions.ts(43,7): error TS2322: Type '{ updatedAt: string; type: "WhatsApp" | "E-mail" | "Telefone" | "Visita Técnica" | "Outros"; clientId: string; contactedPerson: string; subject: string; contactDate: string; isResolved: boolean; ... 4 more ...; createdAt: string; }' is not assignable to type 'ContactHistory'.
+  Types of property 'followUpDate' are incompatible.
+    Type 'string | null | undefined' is not assignable to type 'string | undefined'.
+      Type 'null' is not assignable to type 'string | undefined'.
+src/app/actions/contactHistoryActions.ts(47,11): error TS2322: Type '{ createdAt: string; updatedAt: string; type: "WhatsApp" | "E-mail" | "Telefone" | "Visita Técnica" | "Outros"; clientId: string; contactedPerson: string; subject: string; contactDate: string; isResolved: boolean; followUpDate?: string | ... 1 more ... | undefined; id: string; }' is not assignable to type 'ContactHistory'.
+  Types of property 'followUpDate' are incompatible.
+    Type 'string | null | undefined' is not assignable to type 'string | undefined'.
+      Type 'null' is not assignable to type 'string | undefined'.
+src/app/actions/paymentTermActions.ts(28,11): error TS2741: Property 'createdAt' is missing in type '{ id: string; name: string; installments: { percentage: number; days: number; }[]; }' but required in type 'PaymentTerm'.
+src/components/clients/client-detail-view.tsx(4,34): error TS2300: Duplicate identifier 'User'.
+src/components/clients/client-detail-view.tsx(7,10): error TS2300: Duplicate identifier 'User'.
+src/components/clients/client-detail-view.tsx(38,60): error TS2693: 'User' only refers to a type, but is being used as a value here.

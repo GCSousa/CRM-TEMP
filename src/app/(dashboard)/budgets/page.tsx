@@ -1,0 +1,22 @@
+import { getBudgetsWithDetails } from "@/app/actions/budgetActions";
+import { BudgetsView } from "@/components/budgets/budgets-view";
+
+export default async function BudgetsPage() {
+  const budgets = await getBudgetsWithDetails();
+
+  return (
+    <main className="p-4 sm:p-6 lg:p-8">
+      <div className="max-w-screen-2xl mx-auto">
+        <h1 className="text-3xl font-bold tracking-tight text-foreground">
+          Orçamentos
+        </h1>
+        <p className="mt-2 text-lg text-muted-foreground">
+          Gerencie e acompanhe todos os seus orçamentos.
+        </p>
+      </div>
+      <div className="mt-8 max-w-screen-2xl mx-auto">
+        <BudgetsView initialBudgets={budgets} />
+      </div>
+    </main>
+  );
+}
